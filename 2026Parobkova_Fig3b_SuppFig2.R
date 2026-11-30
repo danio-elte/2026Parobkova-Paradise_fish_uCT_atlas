@@ -24,7 +24,7 @@ dir.create(out_dir, showWarnings = FALSE, recursive = TRUE)
 TEMPORARY   <- FALSE  # TRUE adds a red "temporary figure" caption
 SHOW_LABELS <- TRUE   # structure names written next to the last data point of each line
 
-t2   <- read_csv(file.path(data_dir, "2026Parobkova-pfish_uCT-Supplementary_Table_2_20261121"), show_col_types = FALSE)
+t2   <- read_csv(file.path(data_dir, "2026Parobkova-pfish_uCT-Supplementary_Table_2.csv"), show_col_types = FALSE)
 cols <- read_csv(file.path(data_dir, "pfish_uCT_segmentation_colors.csv"), show_col_types = FALSE)
 pal  <- setNames(cols$hex, cols$structure)
 

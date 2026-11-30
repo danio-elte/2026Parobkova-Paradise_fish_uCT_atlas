@@ -34,9 +34,9 @@ P_ADJUST    <- "none"  # significance marks: raw Welch p-values ("none") or Benj
 ALPHA       <- 0.05
 MAKE_FACETS <- TRUE    # also write the one-panel-per-structure supplementary figure
 
-# structures per row of the figure (order as in Table 5 of the manuscript)
-row_nerv <- c("telencephalon", "olfactory bulb", "hypothalamus", "pituitary", "optic tectum",
-              "cerebellum", "brain stem",                  # Brain
+# structures per row of the figure (brain regions rostral to caudal)
+row_nerv <- c("olfactory bulbs", "telencephalic lobes", "diencephalon", "pituitary gland", "mesencephalon",
+              "cerebellum", "medulla oblongata",           # Brain (seven regions, rostral to caudal)
               "spinal cord", "optic nerve",                # Nervous system
               "retina", "choroid", "sclera", "lens")       # Eye
 row_rest <- c("heart", "sinus venosus", "bulbus arteriosus",    # Cardiovascular
@@ -46,7 +46,7 @@ sex_limited <- c("testis", "ovary")
 struct_all  <- c(row_nerv, row_rest)
 
 # ---- read data -----------------------------------------------------------------
-tab  <- read_csv(file.path(data_dir, "2026Parobkova-pfish_uCT-Supplementary_Table_1_20261121"), show_col_types = FALSE)
+tab  <- read_csv(file.path(data_dir, "Supplementary_Table_1.csv"), show_col_types = FALSE)
 cols <- read_csv(file.path(data_dir, "pfish_uCT_segmentation_colors.csv"), show_col_types = FALSE)
 
 pal <- setNames(cols$hex, cols$structure)

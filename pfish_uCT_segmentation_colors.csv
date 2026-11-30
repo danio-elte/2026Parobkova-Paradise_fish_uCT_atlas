@@ -1,0 +1,27 @@
+structure,hex,source
+cerebellum,#97E209,supplied
+optic tectum,#E30FE0,supplied
+brain stem,#064003,supplied
+spinal cord,#087860,supplied
+telencephalon,#145571,supplied
+hypothalamus,#15DDDD,supplied
+optic nerve,#510ED8,supplied
+pituitary,#BA80BD,supplied
+olfactory bulb,#9A9B13,supplied
+heart,#880300,supplied
+bulbus arteriosus,#16E012,supplied
+sinus venosus,#A4117C,supplied
+liver,#E8E98B,supplied
+intestines,#14E5E9,supplied
+swimming bladder,#BEE7DF,supplied
+stomach,#E7597F,supplied
+testis,#08B55B,supplied
+ovary,#C2C2C2,supplied
+muscle,#F28E2B,PLACEHOLDER - no colour supplied
+retina,#FFB000,PLACEHOLDER - no colour supplied
+choroid,#7A4B2A,PLACEHOLDER - no colour supplied
+sclera,#FFD8B0,PLACEHOLDER - no colour supplied
+lens,#4FA3FF,PLACEHOLDER - no colour supplied
+hindbrain (legacy),#8C8C8C,PLACEHOLDER - no colour supplied
+midbrain (legacy),#5E5E5E,PLACEHOLDER - no colour supplied
+brain,#6E6E6E,whole-brain (juvenile) - neutral grey; no adult equivalent
